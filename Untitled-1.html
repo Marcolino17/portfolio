@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marcolino Cazola | Cybersecurity & Graphic Design</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial, Helvetica, sans-serif}
+
+body{background:linear-gradient(135deg,#020617,#0f172a);color:#e2e8f0;scroll-behavior:smooth}
+
+header{background:rgba(2,6,23,.85);backdrop-filter: blur(8px);padding:20px 8%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;border-bottom:1px solid #1e293b;z-index:1000}
+header h1{color:#22c55e;letter-spacing:1px;transition:.3s}
+header h1:hover{transform:scale(1.05)}
+
+nav a{color:#cbd5f5;margin-left:22px;text-decoration:none;font-size:14px;position:relative}
+nav a::after{content:"";position:absolute;bottom:-6px;left:0;width:0%;height:2px;background:#22c55e;transition:.3s}
+nav a:hover::after{width:100%}
+nav a:hover{color:#22c55e}
+
+.hero{padding:110px 8%;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero h2{font-size:48px;margin-bottom:20px}
+.hero span{color:#22c55e}
+.hero p{color:#94a3b8;margin-bottom:25px}
+
+.profile-pic{width:280px;height:280px;border-radius:20px;object-fit:cover;border:2px solid #22c55e;box-shadow:0 0 30px rgba(34,197,94,0.35);transition:.4s}
+.profile-pic:hover{transform:scale(1.05) rotate(1deg);box-shadow:0 0 40px rgba(34,197,94,0.6)}
+
+.btn{display:inline-block;padding:13px 30px;background:#22c55e;color:#020617;border-radius:10px;text-decoration:none;font-weight:bold;transition:.3s}
+.btn:hover{transform:translateY(-4px);box-shadow:0 10px 25px rgba(34,197,94,.3)}
+
+section{padding:90px 8%}
+.section-title{font-size:34px;margin-bottom:40px;color:#22c55e;position:relative}
+.section-title::after{content:"";position:absolute;bottom:-10px;left:0;width:60px;height:3px;background:#22c55e}
+
+.about-box{background:#020617;padding:30px;border-radius:15px;border:1px solid #1e293b;line-height:1.8;transition:.3s}
+.about-box:hover{transform:translateY(-5px);border-color:#22c55e}
+
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:30px}
+.skill-group{background:#020617;padding:25px;border-radius:15px;border:1px solid #1e293b;transition:.3s}
+.skill-group:hover{transform:translateY(-6px);border-color:#22c55e}
+.skill-group h3{margin-bottom:20px;color:#22c55e}
+
+.skill-bar{margin-bottom:18px}
+.skill-bar span{font-size:14px}
+.bar{height:8px;background:#1e293b;border-radius:20px;margin-top:6px;overflow:hidden}
+.fill{height:100%;background:linear-gradient(90deg,#22c55e,#4ade80)}
+
+/* EXTRACURRICULAR ICONS */
+.activities{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:25px}
+.activity-card{background:#020617;border:1px solid #1e293b;border-radius:15px;padding:30px;text-align:center;transition:.3s}
+.activity-card:hover{transform:translateY(-6px);border-color:#22c55e}
+.activity-icon{font-size:42px;margin-bottom:15px}
+.activity-title{font-size:15px;color:#cbd5f5}
+
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+.card{background:#020617;padding:25px;border-radius:15px;border:1px solid #1e293b;transition:.35s}
+.card:hover{transform:translateY(-8px) scale(1.02);border-color:#22c55e;box-shadow:0 15px 35px rgba(0,0,0,.4)}
+.card h3{color:#22c55e;margin-bottom:10px}
+.card p{color:#94a3b8;font-size:14px}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.gallery-item{background:#020617;border:1px solid #1e293b;border-radius:14px;padding:10px;text-align:center;transition:.35s;overflow:hidden}
+.gallery-item img{width:100%;border-radius:10px;transition:.4s}
+.gallery-item:hover{border-color:#22c55e;transform:translateY(-6px)}
+.gallery-item:hover img{transform:scale(1.08)}
+.gallery-item p{font-size:13px;color:#94a3b8;margin-top:10px}
+
+.contact-box{background:#020617;padding:30px;border-radius:15px;border:1px solid #1e293b;line-height:2;transition:.3s}
+.contact-box:hover{transform:translateY(-5px);border-color:#22c55e}
+
+footer{text-align:center;padding:30px;border-top:1px solid #1e293b;background:#020617;color:#64748b}
+
+@media(max-width:768px){.hero{grid-template-columns:1fr;text-align:center}}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Marcolino Cazola</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#activities">Activities</a>
+<a href="#cyber">Cyber Projects</a>
+<a href="#design">Design Work</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h2>Cybersecurity & <span>Graphic Design</span></h2>
+<p>Security Analyst • Ethical Hacking • Visual Branding • Digital Design</p>
+<a href="#design" class="btn">View Design Work</a>
+</div>
+<div>
+<img src="WhatsApp Image 2023-11-06 at 5.24.13 PM (1).jpeg" class="profile-pic">
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<div class="about-box">
+<p>I am a cybersecurity student focused on penetration testing, threat detection, and security monitoring. I enjoy analyzing how systems can be attacked and learning how to defend them against real-world threats.</p>
+<br>
+<p>I am also a creative graphic designer creating poster artwork, brand identity visuals, and digital creative content. I combine technical thinking with creative problem solving.</p>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title">Skills & Languages</h2>
+<div class="skills-grid">
+
+<div class="skill-group">
+<h3>Cybersecurity Skills</h3>
+<div class="skill-bar"><span>Burp Suite — Web Testing</span><div class="bar"><div class="fill" style="width:85%"></div></div></div>
+<div class="skill-bar"><span>Threat Analysis — Attack Pattern Recognition</span><div class="bar"><div class="fill" style="width:80%"></div></div></div>
+<div class="skill-bar"><span>Log Review — Suspicious Activity Identification</span><div class="bar"><div class="fill" style="width:82%"></div></div></div>
+<div class="skill-bar"><span>Incident Support — Escalation Handling</span><div class="bar"><div class="fill" style="width:75%"></div></div></div>
+<div class="skill-bar"><span>Security Tools — Alert Investigation</span><div class="bar"><div class="fill" style="width:78%"></div></div></div>
+</div>
+
+<div class="skill-group">
+<h3>Languages</h3>
+<div class="skill-bar"><span>Portuguese — Native</span><div class="bar"><div class="fill" style="width:100%"></div></div></div>
+<div class="skill-bar"><span>English — Advanced</span><div class="bar"><div class="fill" style="width:90%"></div></div></div>
+<div class="skill-bar"><span>Afrikaans — Advanced</span><div class="bar"><div class="fill" style="width:85%"></div></div></div>
+<div class="skill-bar"><span>Spanish — Intermediate</span><div class="bar"><div class="fill" style="width:70%"></div></div></div>
+<div class="skill-bar"><span>German — Intermediate</span><div class="bar"><div class="fill" style="width:65%"></div></div></div>
+</div>
+
+</div>
+</section>
+
+<section id="activities">
+<h2 class="section-title">Extracurricular Activities</h2>
+
+<div class="activities">
+
+<div class="activity-card">
+<div class="activity-icon">🥋</div>
+<div class="activity-title">Judo</div>
+</div>
+
+<div class="activity-card">
+<div class="activity-icon">🎹</div>
+<div class="activity-title">Piano</div>
+</div>
+
+<div class="activity-card">
+<div class="activity-icon">🎮</div>
+<div class="activity-title">Online Gaming</div>
+</div>
+
+<div class="activity-card">
+<div class="activity-icon">🎥</div>
+<div class="activity-title">Watching Documentaries</div>
+</div>
+
+<div class="activity-card">
+<div class="activity-icon">📚</div>
+<div class="activity-title">Reading Books</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="cyber">
+<h2 class="section-title">Cybersecurity Projects</h2>
+<div class="projects">
+
+<div class="card">
+<h3>Website Pentest — Burp Suite</h3>
+<p>Performed web application testing by intercepting requests, testing input validation, and analyzing session behavior to identify possible vulnerabilities.</p>
+</div>
+
+<div class="card">
+<h3>SIEM Alert Investigation Simulation</h3>
+<p>Investigated suspicious login attempts and abnormal user behavior patterns using simulated SIEM dashboards.</p>
+</div>
+
+<div class="card">
+<h3>Network Packet Analysis</h3>
+<p>Analyzed packet captures to detect suspicious outbound traffic and possible command-and-control patterns.</p>
+</div>
+
+<div class="card">
+<h3>Vulnerability Scanning Lab</h3>
+<p>Performed vulnerability scanning in a lab environment to detect outdated software, weak ports, and misconfigurations.</p>
+</div>
+
+</div>
+</section>
+
+<section id="design">
+<h2 class="section-title">Graphic Design Work</h2>
+<div class="gallery">
+<div class="gallery-item"><img src="VIVET2.png"><p>Design Project</p></div>
+<div class="gallery-item"><img src="JUST DO IT.png"><p>Design Project</p></div>
+<div class="gallery-item"><img src="Untitled-1.png"><p>Design Project</p></div>
+<div class="gallery-item"><img src="lim.png"><p>Design Project</p></div>
+<div class="gallery-item"><img src="wildflower.png"><p>Design Project</p></div>
+<div class="gallery-item"><img src="man on the boat2.png"><p>Design Project</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<div class="contact-box">
+Email: manuelcazaola0@gmail.com<br>
+Phone: 7696294799<br>
+LinkedIn: linkedin.com/in/marcolino1/<br>
+Instagram Personal: @kennely.mc<br>
+Instagram Design: @K3nn.gallery
+</div>
+</section>
+
+<footer>
+© 2026 Marcolino Cazola — Cybersecurity & Graphic Design
+</footer>
+
+</body>
+</html>
